@@ -1,0 +1,10 @@
+{
+  "products": [
+    { "id": 1, "name": "Ноутбук", "price": 1000, "category": "electronics", "image": "laptop.jpg", "inStock": true },
+    { "id": 2, "name": "Мышь", "price": 50, "category": "electronics", "image": "mouse.jpg", "inStock": true },
+    { "id": 3, "name": "Клавиатура", "price": 150, "category": "electronics", "image": "keyboard.jpg", "inStock": true },
+    { "id": 4, "name": "Наушники", "price": 200, "category": "electronics", "image": "headphones.jpg", "inStock": false },
+    { "id": 5, "name": "Футболка", "price": 30, "category": "clothing", "image": "tshirt.jpg", "inStock": true },
+    { "id": 6, "name": "Джинсы", "price": 80, "category": "clothing", "image": "jeans.jpg", "inStock": true }
+  ]
+}
