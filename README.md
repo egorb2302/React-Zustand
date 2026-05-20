@@ -13,4 +13,4 @@ cd "App"
 npm run dev:all
 ```
 
-Stydying of Zustand
+Zustand stydying
